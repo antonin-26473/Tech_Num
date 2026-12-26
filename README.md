@@ -23,7 +23,7 @@ Le notebook doit s'exécuter de haut en bas depuis la racine du dépôt.
 ## Avancement
 
 - [x] Q1 : interprétation, m(t), E[N_T], stabilité (à relire par le groupe)
-- [ ] Q2 : simulation d'Ogata
+- [x] Q2 : simulation d'Ogata (à relire par le groupe)
 - [ ] Q3 : simulation de Dassios-Zhao et comparaison des lois
 - [ ] Q4 : maximum de vraisemblance
 - [ ] Q5 : données Danish et test du changement de temps
