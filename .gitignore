@@ -1,0 +1,6 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+
+# Énoncé et articles : le dépôt est public, on ne republie pas ces PDF
+Projets/*.pdf
